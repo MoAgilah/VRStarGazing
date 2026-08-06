@@ -1,113 +1,97 @@
-# VRStarGazing
+# VR Stargazing
 
-A Unity-based **VR astronomy visualisation project** that renders stellar systems using real-world star catalogue data.
+A modern Unity astronomy visualisation project that demonstrates data-driven rendering, procedural star generation and interactive celestial simulation.
 
-The project explores immersive spatial visualisation, procedural star placement, constellation rendering, and interactive educational experiences within virtual reality environments.
+VR Stargazing explores the engineering principles behind real-time astronomical visualisation by transforming the Bright Star Catalogue into an interactive three-dimensional night sky. Rather than manually constructing celestial environments, the project generates stars procedurally through catalogue processing, coordinate conversion, spectral classification and custom rendering while supporting interactive constellation visualisation.
 
-> **Status:** Ongoing development — currently focused on star systems and constellation rendering, with planned expansion toward broader celestial body simulation.
-
----
-
-## 🧠 Overview
-
-VRStarGazing was developed to explore how astronomical datasets can be visualised in an interactive VR environment using Unity.
-
-The project currently renders stars and selected constellations using real positional data, allowing users to observe spatial relationships and stellar layouts within an immersive 3D environment.
-
-Future development aims to expand the system toward larger-scale celestial simulation and educational visualisation tools.
+The project focuses on software engineering and astronomical simulation rather than producing a finished virtual reality experience, providing a foundation for future refactoring that reflects my own engineering practices while expanding the simulation to include planets and additional celestial bodies.
 
 ---
 
-## ⚙️ Key Features
+## The Engineering Problem
 
-- VR-based astronomy visualisation
-- Real-world star data integration
-- Procedural star placement
-- Constellation rendering systems
-- Spatial 3D scene visualisation
-- Interactive immersive environment
-- Expandable celestial simulation architecture
-- Unity-based rendering and scene management
+Astronomical visualisation requires significantly more than displaying points in three-dimensional space. Raw catalogue data must be interpreted, celestial coordinates converted into spatial positions, stellar properties transformed into visual characteristics and thousands of objects generated efficiently while remaining interactive in real time.
+
+VR Stargazing addresses this challenge by organising astronomical data processing, procedural rendering and constellation visualisation into focused systems that leverage Unity's component architecture. The completed implementation will later be refactored into a cleaner, more modular design while expanding the simulation to support virtual reality, planetary systems and additional astronomical datasets.
 
 ---
 
-## 🌌 Current Systems
+## Project Architecture
 
-### Stellar Rendering
-- Star positioning based on real astronomical data
-- 3D spatial placement and scaling
-- Visual star field generation
+<p align="center">
+  <img width="500" alt="VRStargazing" src="https://github.com/user-attachments/assets/e632659d-5301-4617-ba69-7f13c6ee7e40" />
+</p>
 
-### Constellation Systems
-- Selected constellation rendering
-- Line and relationship visualisation between stars
-- Interactive observation in VR space
-
-### VR Environment
-- Immersive first-person exploration
-- Spatial viewing of astronomical layouts
-- Unity XR integration foundations
+The project is organised around a data-driven rendering pipeline that separates astronomical data processing, procedural star generation, constellation visualisation and user interaction. Runtime systems transform catalogue data into an interactive three-dimensional environment while maintaining clear boundaries between simulation data, rendering and presentation.
 
 ---
 
-## 🧱 Architecture
+## Architecture Goals
 
-The project is structured around modular Unity systems for data processing, scene management, rendering, and VR interaction.
+The project was designed to demonstrate:
 
-```text
-VRStarGazing/
-├── Assets/           → Unity assets, scenes, scripts, and materials
-├── Scripts/          → Data parsing and gameplay logic
-├── Resources/        → Star datasets and visual assets
-├── XR/               → VR integration systems
-└── ProjectSettings/  → Unity project configuration
-```
+- Astronomical data processing
+- Procedural rendering
+- Data-driven visualisation
+- Runtime scene generation
+- Mathematical coordinate conversion
+- Custom shader development
+- Interactive constellation systems
+- Separation of concerns
 
-The architecture is designed to support future expansion into additional celestial simulation systems while maintaining reusable data and rendering workflows.
+Although demonstrated using Unity, these engineering principles are transferable to scientific visualisation, simulation software and other data-driven rendering applications.
 
 ---
 
-## 🛠 Technologies
+## Key Features
+
+- Bright Star Catalogue binary data processing
+- Real-time procedural star field generation
+- Astronomical coordinate conversion
+- Spectral classification and colour mapping
+- Magnitude-based star sizing
+- Interactive constellation visualisation
+- Custom shader-based star rendering
+- Modular astronomical visualisation systems
+
+---
+
+## Technologies & Engineering Practices
+
+### Development
 
 - Unity
 - C#
-- VR/XR development
-- Astronomical data visualisation
-- Spatial rendering systems
-- Procedural scene generation
-- Real-time 3D rendering
+- Universal Render Pipeline
+- ShaderLab / HLSL
+- Visual Studio 2022
+- Git
+
+### Engineering Practices
+
+- Data-Driven Architecture
+- Procedural Generation
+- Mathematical Simulation
+- Real-Time Rendering
+- Object-Oriented Design
+- Separation of Concerns
+- Modular Architecture
+- Incremental Refactoring
 
 ---
 
-## 🚀 Getting Started
+## Architecture Highlights
 
-### Requirements
-
-- Unity Editor
-- VR-compatible environment (optional for non-VR inspection)
-- Windows 10/11
-
-### Steps
-
-1. Clone the repository.
-2. Open the project in Unity.
-3. Load the main scene.
-4. Run the project through the Unity Editor or a compatible VR setup.
+- Data-driven rendering pipeline
+- Procedural star generation
+- Astronomical coordinate conversion
+- Runtime constellation visualisation
+- Clear separation between data processing and visual presentation
 
 ---
 
-## 🔭 Future Work
+## Engineering Outcome
 
-- Expand beyond stars into planets and other celestial bodies
-- Add larger astronomical datasets
-- Improve constellation interaction systems
-- Introduce educational overlays and information panels
-- Add procedural galaxy and nebula generation
-- Improve VR interaction and navigation systems
-- Explore real-time astronomical simulation workflows
+VR Stargazing demonstrates how astronomical catalogue data can be transformed into an interactive real-time visualisation using Unity. By combining binary data processing, coordinate conversion, procedural generation and custom rendering, the project establishes a modular foundation for astronomical simulation while providing the basis for future refactoring, virtual reality support and the addition of planets and other celestial bodies.
 
 ---
-
-## Project Context
-
-This project was developed as part of a graphics programming and interactive simulation portfolio to explore VR development, astronomical data visualisation, spatial rendering systems, and immersive educational experiences using Unity.
